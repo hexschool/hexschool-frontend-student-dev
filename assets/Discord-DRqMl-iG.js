@@ -1,0 +1,1 @@
+import{o as a,b as s,c,q as r,e as i,x as u}from"./index-DsxOhwtT.js";const l={__name:"Discord",setup(_){const t=r();return a(async()=>{const{code:e,state:o}=t.query;!e||!o||await u.apiGetDiscordCallback(e,o)}),(e,o)=>{const n=i("Loading");return s(),c(n,{active:!0,"z-index":1060})}}};export{l as default};
